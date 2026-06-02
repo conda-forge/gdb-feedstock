@@ -70,7 +70,6 @@ tests:
   - requirements:
       run:
         - ${{ compiler('c') }}
-        - mold
     script:
       - $PREFIX/bin/gdb --version
       - $PREFIX/bin/gdb -q -ex "show host-charset" --batch
