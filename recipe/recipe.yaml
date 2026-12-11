@@ -19,7 +19,7 @@ source:
 
 build:
   # needed by macOS codesigning script
-  number: 1
+  number: 2
   skip: win or target_platform == "osx-arm64"
   script:
     secrets:
@@ -70,7 +70,6 @@ tests:
   - requirements:
       run:
         - ${{ compiler('c') }}
-        - mold
     script:
       - $PREFIX/bin/gdb --version
       - $PREFIX/bin/gdb -q -ex "show host-charset" --batch
